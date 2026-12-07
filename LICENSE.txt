@@ -1,0 +1,26 @@
+Copyright (c) 2026 ave
+All rights reserved.
+
+This software and its source code may not be copied, modified, distributed or
+sold without the copyright holder's written permission.
+
+Parts of this software adapt code from projects under the MIT License; their
+copyright and license notices are in THIRD_PARTY_NOTICES.md and apply to
+those parts.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY ARISING
+FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR ITS USE.
+
+Arges is a chart editor. It does not provide music, charts or any game's
+assets. Users are solely responsible for the content they create, convert or
+distribute with it, and for having the rights to do so. The copyright holder
+does not endorse or condone using Arges to infringe copyright or for any
+other unlawful purpose, and is not responsible for such use.
+
+SOUND VOLTEX is a trademark of KONAMI, and Taiko no Tatsujin of Bandai Namco
+Entertainment. K-Shoot MANIA, USC, osu!, Etterna, Quaver, TJAPlayer, OpenTaiko
+and Taiko Web belong to their respective owners. They are named only to describe
+compatibility, and Arges is not affiliated with or endorsed by any of them.
